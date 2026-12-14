@@ -52,27 +52,32 @@
 ## 📊 GitHub Activity & Problem Solving
 
 <div align="center">
-  <a href="https://github.com/GrrRrra">
-    <img src="https://github-readme-stats.vercel.app/api?username=GrrRrra&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=34d399&text_color=e6edf3&hide_border=true&count_private=true&include_all_commits=true" height="170" alt="GrrRrra GitHub Stats" />
-  </a>
-  <a href="https://github.com/GrrRrra">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrrRrra&layout=compact&bg_color=0d1117&title_color=10b981&text_color=e6edf3&hide_border=true&langs_count=6" height="170" alt="GrrRrra Top Languages" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://github.com/GrrRrra">
-    <img src="https://streak-stats.demolab.com?user=GrrRrra&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=10b981&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2937&hide_border=true" height="165" alt="GrrRrra GitHub Streak" />
-  </a>
-  <a href="https://solved.ac/wjdduswns02">
-    <img src="https://mazassumnida.wtf/api/generate_badge?boj=wjdduswns02" height="165" alt="Solved.ac Profile" />
-  </a>
-
-  <br /><br />
-
-  <a href="https://github.com/GrrRrra">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=GrrRrra&bg_color=0d1117&color=e6edf3&line=10b981&point=34d399&area=true&area_color=064e3b&hide_border=true" width="96%" alt="GrrRrra GitHub Activity Graph" />
-  </a>
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/GrrRrra">
+          <img src="https://github-readme-stats.vercel.app/api?username=GrrRrra&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=34d399&text_color=e6edf3&hide_border=true&count_private=true" height="170" alt="GrrRrra GitHub Stats" />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/GrrRrra">
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrrRrra&layout=compact&bg_color=0d1117&title_color=10b981&text_color=e6edf3&hide_border=true&langs_count=6" height="170" alt="GrrRrra Top Languages" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/GrrRrra">
+          <img src="https://streak-stats.demolab.com?user=GrrRrra&background=0d1117&ring=10b981&fire=34d399&currStreakLabel=10b981&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1f2937&hide_border=true" height="165" alt="GrrRrra GitHub Streak" />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://solved.ac/wjdduswns02">
+          <img src="https://mazassumnida.wtf/api/generate_badge?boj=wjdduswns02" height="165" alt="Solved.ac Profile" />
+        </a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
