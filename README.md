@@ -86,9 +86,11 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**Virtual Try-On Platform (DEU-CS-26-03)**](https://github.com/orgs/DEU-CS-26-03/repositories) | AI virtual try-on service with Spring Boot API, JWT auth, Nginx, and CatVTON/ComfyUI inference | `Spring Boot` `Python` `TypeScript` `Nginx` |
+| [**CS2 Matchmaker Demo**](https://github.com/cs2match/cs2matchmaker_demo) | Counter-Strike 2 matchmaking platform with rating-based player profiles, map filters, and chat | `Python` `Backend` `DB` |
+| [**KioskCraft**](https://github.com/DEU-CS-25-03/KioskCraft) | Custom kiosk builder & store sales analytics package (Software Engineering team project) | `Java` `MySQL` |
 | [**PDF-Genie-Web**](https://github.com/GrrRrra/PDF-Genie-Web) | GDGoC 401 Study — AI-assisted Vibe Coding web project | `Python` `Web` |
 | [**GDGoC DEU Backend Study**](https://github.com/GrrRrra/GDGoC-DEU-24-25-backend-project-study) | Backend engineering study project for GDGoC DEU 24-25 | `TypeScript` `Backend` |
-| [**VisualMediaPlayer O.QViewer**](https://github.com/GrrRrra/VisualMediaPlayer_O.QViewer) | Media player capable of extracting MP3 audio from MP4 videos | `Media` `Desktop` |
 | [**Coding Test Practice**](https://github.com/GrrRrra/coding_test_prectice) | Algorithm & coding test practice archive ([Solved.ac](https://solved.ac/wjdduswns02)) | `Java` `Algorithm` |
 | [**Dev Notes (Notion)**](https://www.notion.so/4522ef2a9b294676960040dfb6919a67) | Personal archive of troubleshooting notes, CS fundamentals, and backend/DB learnings | `Notion` `Docs` |
 
