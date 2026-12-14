@@ -14,7 +14,7 @@
   [![Notion Portfolio](https://img.shields.io/badge/Notion_Notes-000000?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/4522ef2a9b294676960040dfb6919a67)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yeonjun-jeong-17b2433b4/)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GrrRrra)
-  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@JungYeonJun)
+  [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Jeong_YeonJun)
   [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/donkin_15.10/)
 </div>
 
