@@ -1,7 +1,9 @@
 <!-- Profile README for GrrRrra -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=210&section=header&text=HOLA,%20I'm%20YeonJun&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Database%20Developer%20%7C%20Smart%20Factory%20%7C%20AI-Native%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=210&section=header&text=HOLA,%20I'm%20YeonJun&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20%C2%B7%20Database%20%C2%B7%20Smart%20Factory%20%C2%B7%20AI-Native%20Builder&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+
+  <br />
 
   <a href="https://github.com/GrrRrra">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=10B981&center=true&vCenter=true&width=680&lines=Backend+%26+Database+Engineer+growing+every+day;Building+reliable+systems+for+Smart+Factory;Exploring+AI-Native+workflows+with+Code+Agents;Solved.ac+%26+Dev+Notes+enthusiast+%F0%9F%93%9A" alt="Typing SVG" />
