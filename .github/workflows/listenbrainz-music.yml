@@ -11,22 +11,16 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Fetch ListenBrainz Top 8 & update README
+      - name: Clone, fetch ListenBrainz Top 8, and push if changed
         env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           LISTENBRAINZ_USER: jeong_yeonjun
           MAX_TRACKS: "8"
-        run: python3 .github/scripts/update_music.py
-
-      - name: Commit and push if changed
         run: |
+          set -euo pipefail
+          git clone --depth=1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
+          cd repo
+          python3 .github/scripts/update_music.py
           if git diff --quiet README.md; then
             echo "No README changes to commit."
             exit 0
@@ -35,4 +29,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
           git commit -m "chore: update ListenBrainz top 8 tracks"
-          git push
+          git push origin HEAD:main
