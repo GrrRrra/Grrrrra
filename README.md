@@ -96,12 +96,12 @@
 
 ## 🎧 What I Enjoy
 
-### On Repeat — My Coding Playlist 🎵
-> Tracks I keep on loop while coding — auto-updated every 6 hours via GitHub Actions ✨
+### On Repeat — My Most Played Tracks 🎵
+> Automatically synced with my **YouTube Music** listening history via [ListenBrainz](https://listenbrainz.org/user/jeong_yeonjun) (updated every 6 hours via GitHub Actions ✨)
 
 <div align="center">
 
-<!-- BEGIN YOUTUBE-CARDS -->
+<!-- BEGIN LISTENBRAINZ-MUSIC -->
 [![If It's the Same](https://ytcards.demolab.com/?id=2W7s-1P0gY0&title=If+It%27s+the+Same&lang=en&timestamp=1738335603&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://www.youtube.com/watch?v=2W7s-1P0gY0)
 [![Alright](https://ytcards.demolab.com/?id=67vr-3kpX3Q&title=Alright&lang=en&timestamp=1544615639&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://www.youtube.com/watch?v=67vr-3kpX3Q)
 [![Avid](https://ytcards.demolab.com/?id=0s93gfmrD9I&title=Avid&lang=en&timestamp=1673949869&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://www.youtube.com/watch?v=0s93gfmrD9I)
@@ -110,7 +110,7 @@
 [![Knocks Me Off My Feet](https://ytcards.demolab.com/?id=BI4sC5hidUg&title=Stevie%20Wonder%20-%20Knocks%20Me%20Off%20My%20Feet&lang=en&timestamp=0&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://music.youtube.com/watch?v=BI4sC5hidUg)
 [![Back At One](https://ytcards.demolab.com/?id=rXPfovXw2tw&title=Brian%20McKnight%20-%20Back%20At%20One&lang=en&timestamp=0&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://music.youtube.com/watch?v=rXPfovXw2tw)
 [![JANE DOE](https://ytcards.demolab.com/?id=zuO2fClon98&title=JANE+DOE&lang=en&timestamp=0&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=200&border_radius=5)](https://music.youtube.com/watch?v=zuO2fClon98&si=LPPAyFnRZ16Rcu2Q)
-<!-- END YOUTUBE-CARDS -->
+<!-- END LISTENBRAINZ-MUSIC -->
 
 </div>
 
