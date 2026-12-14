@@ -91,7 +91,7 @@
 | [**KioskCraft**](https://github.com/DEU-CS-25-03/KioskCraft) | Custom kiosk builder & store sales analytics package (Software Engineering team project) | `Java` `MySQL` |
 | [**GDGoC DEU Backend Study**](https://github.com/GrrRrra/GDGoC-DEU-24-25-backend-project-study) | Backend engineering study project for GDGoC DEU 24-25 | `TypeScript` `Backend` |
 | [**Coding Test Practice**](https://github.com/GrrRrra/coding_test_prectice) | Algorithm & coding test practice archive ([Solved.ac](https://solved.ac/wjdduswns02)) | `Java` `Algorithm` |
-| [**Dev Notes (Notion)**](https://www.notion.so/4522ef2a9b294676960040dfb6919a67) | Personal archive of troubleshooting notes, CS fundamentals, and backend/DB learnings | `Notion` `Docs` |
+| [**Dev Notes (Notion)**](https://app.notion.com/p/31ba62e1bb0180c18c4ce9ee668fa41b?v=31ba62e1bb018046b24e000ccf97d245&source=copy_link) | Personal archive of troubleshooting notes, CS fundamentals, and backend/DB learnings | `Notion` `Docs` |
 
 ---
 
